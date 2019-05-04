@@ -4,7 +4,7 @@
 <b>ddd</b>
 ***
 
-***![](file:///var/www/html/index.php)
+***![kotek](file:///var/www/html/index.php)
 \
 
-![](htt![nn](http://localhost/index.php)
+![kotek](htt![nn](http://localhost/index.php)
